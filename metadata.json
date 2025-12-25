@@ -1,0 +1,7 @@
+{
+  "name": "Shivji Dada Patotsav Invitation",
+  "description": "A traditional and elegant digital invitation for the Patadiya family's Patotsav Mahotsav at Vandhiya, Kutch.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
